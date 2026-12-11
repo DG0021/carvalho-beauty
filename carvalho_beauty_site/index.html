@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#070605">
+  <meta name="description" content="Carvalho Beauty — joias, semijoias, maquiagem, bolsas e produtos infantis em Nossa Senhora da Glória, Sergipe. Beleza, estilo e cuidado em um só lugar!">
+  <meta property="og:title" content="Carvalho Beauty | Joias & Semijoias">
+  <meta property="og:description" content="Beleza, estilo e cuidado em um só lugar! Atendimento e entrega local em Nossa Senhora da Glória, SE.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/logo-carvalho.jpg">
+  <title>Carvalho Beauty | Joias & Semijoias</title>
+  <link rel="icon" type="image/jpeg" href="assets/logo-small.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=DM+Sans:wght@400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add("js");</script>
+  <noscript><style>.intro{display:none!important}body.intro-active{overflow:auto!important}.js .reveal{opacity:1!important;transform:none!important}</style></noscript>
+</head>
+<body class="intro-active">
+
+  <!-- ================= INTRO ================= -->
+  <div class="intro" id="intro" role="dialog" aria-label="Apresentação Carvalho Beauty">
+    <div class="intro-half intro-half-l"></div>
+    <div class="intro-half intro-half-r"></div>
+    <canvas class="sparkles" id="introSparkles" aria-hidden="true"></canvas>
+    <div class="intro-seam" aria-hidden="true"></div>
+
+    <button class="intro-skip" id="skipIntro" type="button">Pular <span>›</span></button>
+
+    <div class="intro-stage">
+      <div class="intro-medal">
+        <svg class="intro-ring" viewBox="0 0 200 200" aria-hidden="true">
+          <circle class="ring-draw" cx="100" cy="100" r="97"/>
+          <circle class="ring-dash" cx="100" cy="100" r="91"/>
+        </svg>
+        <div class="intro-logo-wrap">
+          <img src="assets/logo-carvalho.jpg" alt="Logo Carvalho Beauty" class="intro-logo" id="introLogo">
+        </div>
+        <span class="orbit-dot orbit-dot-a" aria-hidden="true"></span>
+        <span class="orbit-dot orbit-dot-b" aria-hidden="true"></span>
+      </div>
+
+      <p class="intro-eyebrow"><span>Joias</span><i>✦</i><span>Semijoias</span><i>✦</i><span>Elegância</span></p>
+      <h1 class="intro-title">
+        <span class="mask"><span>O brilho que revela</span></span>
+        <span class="mask"><span><em>a sua essência.</em></span></span>
+      </h1>
+      <p class="intro-script">Beleza, estilo e cuidado em um só lugar!</p>
+
+      <div class="intro-action">
+        <div class="intro-loader" aria-hidden="true">
+          <div class="loader-track"><div class="loader-fill" id="loaderFill"></div></div>
+          <span class="loader-num" id="loaderNum">0</span>
+        </div>
+        <button class="button button-gold intro-enter" id="enterButton" type="button" tabindex="-1">ENTRAR NA BOUTIQUE <span>↗</span></button>
+      </div>
+    </div>
+    <span class="intro-foot">NOSSA SENHORA DA GLÓRIA · SERGIPE</span>
+  </div>
+
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- ================= HEADER ================= -->
+  <header class="site-header" id="siteHeader">
+    <a class="brand" href="#inicio" aria-label="Carvalho Beauty - início">
+      <img src="assets/logo-small.jpg" alt="" width="44" height="44">
+      <span>CARVALHO <small>BEAUTY</small></span>
+    </a>
+    <nav class="nav" id="mainNav" aria-label="Menu principal">
+      <a href="#inicio" data-spy="inicio">Início</a>
+      <a href="#colecoes" data-spy="colecoes">Coleções</a>
+      <a href="#catalogo" data-spy="catalogo">Peças</a>
+      <a href="#como-comprar" data-spy="como-comprar">Como comprar</a>
+      <a href="#sobre" data-spy="sobre">A marca</a>
+      <a href="#contato" data-spy="contato">Contato</a>
+    </nav>
+    <div class="header-actions">
+      <button class="cart-trigger" id="cartTrigger" type="button" aria-label="Abrir sacola">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l1 13H4z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+        <span class="cart-label">SACOLA</span> <b id="cartCount">0</b>
+      </button>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Abrir menu" aria-expanded="false"><i></i><i></i></button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="inicio">
+      <canvas class="sparkles hero-sparkles" id="heroSparkles" aria-hidden="true"></canvas>
+      <div class="hero-copy">
+        <p class="eyebrow reveal" style="--d:.05s"><span class="line"></span> CARVALHO BEAUTY · NOSSA SENHORA DA GLÓRIA</p>
+        <h2 class="hero-title">
+          <span class="mask"><span class="reveal-line" style="--d:.15s">Seu brilho.</span></span>
+          <span class="mask"><span class="reveal-line" style="--d:.3s"><em>Suas regras.</em></span></span>
+        </h2>
+        <p class="hero-text reveal" style="--d:.45s">Joias, semijoias e acessórios que traduzem personalidade, delicadeza e presença. Encontre o detalhe que transforma o seu momento.</p>
+        <div class="hero-cta reveal" style="--d:.6s">
+          <a class="button button-gold" href="#catalogo">DESCOBRIR COLEÇÃO <span>↗</span></a>
+          <a class="button button-ghost" href="#contato">FALAR NO WHATSAPP</a>
+        </div>
+        <div class="hero-note reveal" style="--d:.75s"><span class="spark">✧</span> BELEZA, ESTILO E CUIDADO EM UM SÓ LUGAR.</div>
+      </div>
+
+      <div class="hero-art reveal" style="--d:.3s" id="heroArt">
+        <div class="hero-medal" data-depth="1">
+          <div class="medal-ring medal-ring-1"></div>
+          <div class="medal-ring medal-ring-2"></div>
+          <img src="assets/logo-carvalho.jpg" alt="Logo Carvalho Beauty — coroa e monograma CB dourados" class="medal-logo">
+          <span class="medal-shine"></span>
+        </div>
+        <span class="hero-star star-a" data-depth="2">✦</span>
+        <span class="hero-star star-b" data-depth="3">✧</span>
+        <span class="hero-star star-c" data-depth="2">✦</span>
+        <div class="hero-stamp" data-depth="2.5">ENTREGA<br>LOCAL<small>em Nossa Senhora da Glória</small></div>
+      </div>
+
+      <a class="scroll-cue" href="#colecoes" aria-label="Rolar para ver as coleções"><span></span></a>
+    </section>
+
+    <!-- ================= MARQUEE ================= -->
+    <section class="ticker" aria-label="Diferenciais">
+      <div class="ticker-track">
+        <div class="ticker-group">
+          <span>✦ CURADORIA COM CARINHO</span><span>✦ BELEZA EM CADA DETALHE</span><span>✦ ATENDIMENTO LOCAL</span><span>✦ SEU ESTILO, SEU BRILHO</span><span>✦ SEMIJOIAS · MAQUIAGEM · BOLSAS · INFANTIL</span>
+        </div>
+        <div class="ticker-group" aria-hidden="true">
+          <span>✦ CURADORIA COM CARINHO</span><span>✦ BELEZA EM CADA DETALHE</span><span>✦ ATENDIMENTO LOCAL</span><span>✦ SEU ESTILO, SEU BRILHO</span><span>✦ SEMIJOIAS · MAQUIAGEM · BOLSAS · INFANTIL</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= COLEÇÕES ================= -->
+    <section class="section collections" id="colecoes">
+      <div class="section-heading">
+        <p class="eyebrow reveal">ENCONTRE O SEU ESTILO</p>
+        <h2 class="reveal" style="--d:.08s">Explore nossas <em>coleções.</em></h2>
+        <p class="reveal" style="--d:.16s">Um universo de detalhes para acompanhar você — e quem você ama — em todos os momentos.</p>
+      </div>
+      <div class="collection-grid">
+        <button class="collection-card reveal" style="--d:.05s" data-group="Semijoias" type="button">
+          <svg class="c-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12l4 6-10 12L2 9z"/><path d="M2 9h20M9 3l-2 6 5 12 5-12-2-6"/></svg>
+          <span>01 / COLEÇÃO</span><strong>Semijoias</strong><em class="c-price">de R$ 39,90 a R$ 169,90</em><i>Explorar <b>↗</b></i>
+        </button>
+        <button class="collection-card reveal" style="--d:.15s" data-group="Maquiagem" type="button">
+          <svg class="c-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 21h8v-7H8z"/><path d="M9 14v-4h6v4M10.5 10l.5-7 3 2v5"/></svg>
+          <span>02 / COLEÇÃO</span><strong>Maquiagem</strong><em class="c-price">de R$ 5 a R$ 15</em><i>Explorar <b>↗</b></i>
+        </button>
+        <button class="collection-card reveal" style="--d:.25s" data-group="Bolsas" type="button">
+          <svg class="c-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l1 13H4z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+          <span>03 / COLEÇÃO</span><strong>Bolsas</strong><em class="c-price">de R$ 39,90 a R$ 49,90</em><i>Explorar <b>↗</b></i>
+        </button>
+        <button class="collection-card reveal" style="--d:.35s" data-group="Infantil" type="button">
+          <svg class="c-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.6 5.6 6.1.7-4.5 4.2 1.2 6L12 16.5 6.6 19.5l1.2-6L3.3 9.3l6.1-.7z"/></svg>
+          <span>04 / COLEÇÃO</span><strong>Infantil</strong><em class="c-price">de R$ 5 a R$ 49,90</em><i>Explorar <b>↗</b></i>
+        </button>
+      </div>
+    </section>
+
+    <!-- ================= CATÁLOGO ================= -->
+    <section class="section catalog-section" id="catalogo">
+      <div class="section-heading catalog-heading">
+        <div><p class="eyebrow reveal">A SELEÇÃO CARVALHO</p><h2 class="reveal" style="--d:.08s">Peças que <em>encantam.</em></h2></div>
+        <p class="reveal" style="--d:.16s">Escolha suas favoritas, monte sua sacola e finalize pelo WhatsApp. Confirmamos disponibilidade e entrega com você.</p>
+      </div>
+      <div class="catalog-tools reveal">
+        <div class="filters" id="filters" role="tablist" aria-label="Categorias"></div>
+        <label class="search-box"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="searchInput" type="search" placeholder="Buscar uma peça..." aria-label="Buscar produtos"></label>
+      </div>
+      <div class="subfilters" id="subfilters" aria-label="Tipos de semijoia"></div>
+      <p class="results-count" id="resultsCount" aria-live="polite"></p>
+      <div class="product-grid" id="productGrid"></div>
+      <p class="catalog-hint">Valores e disponibilidade são confirmados diretamente com nosso atendimento.</p>
+    </section>
+
+    <!-- ================= COMO COMPRAR ================= -->
+    <section class="section steps" id="como-comprar">
+      <div class="section-heading">
+        <p class="eyebrow reveal">SIMPLES E SEGURO</p>
+        <h2 class="reveal" style="--d:.08s">Como <em>comprar.</em></h2>
+        <p class="reveal" style="--d:.16s">Do clique ao brilho, em três passos.</p>
+      </div>
+      <ol class="steps-grid">
+        <li class="step reveal" style="--d:.05s"><b>01</b><h3>Escolha suas peças</h3><p>Navegue pelas coleções e adicione suas favoritas à sacola.</p></li>
+        <li class="step reveal" style="--d:.18s"><b>02</b><h3>Finalize no WhatsApp</h3><p>Seu pedido vai pronto para a Ingrid ou a Yasmim, que confirmam tudo com você.</p></li>
+        <li class="step reveal" style="--d:.31s"><b>03</b><h3>Receba em Glória</h3><p>Entrega local em Nossa Senhora da Glória, com todo o carinho.</p></li>
+      </ol>
+    </section>
+
+    <!-- ================= MANIFESTO ================= -->
+    <section class="manifesto" id="sobre">
+      <canvas class="sparkles manifesto-sparkles" id="manifestoSparkles" aria-hidden="true"></canvas>
+      <div class="manifesto-inner">
+        <div class="manifesto-mark reveal">✧</div>
+        <p class="eyebrow reveal" style="--d:.08s">MAIS QUE UM ACESSÓRIO</p>
+        <h2 class="reveal" style="--d:.16s">O detalhe certo<br>muda <em>tudo.</em></h2>
+        <p class="reveal" style="--d:.24s">A Carvalho Beauty nasceu para celebrar a beleza que existe em cada pessoa. Nossa seleção é feita para acompanhar histórias, marcar momentos e deixar cada produção ainda mais especial.</p>
+        <span class="signature reveal" style="--d:.32s">Carvalho Beauty</span>
+      </div>
+    </section>
+
+    <!-- ================= FAQ ================= -->
+    <section class="section faq" id="duvidas">
+      <div class="section-heading">
+        <p class="eyebrow reveal">DÚVIDAS FREQUENTES</p>
+        <h2 class="reveal" style="--d:.08s">Fale com <em>confiança.</em></h2>
+      </div>
+      <div class="faq-list reveal" style="--d:.12s">
+        <details><summary>Vocês entregam fora de Nossa Senhora da Glória?</summary><p>No momento, nossas entregas são locais, em Nossa Senhora da Glória (SE). Para outras situações, chame a gente no WhatsApp e conversamos.</p></details>
+        <details><summary>Como faço meu pedido?</summary><p>Adicione as peças à sacola e toque em “Finalizar pelo WhatsApp”. Sua lista segue pronta para a Ingrid ou a Yasmim, que confirmam disponibilidade, valores e entrega.</p></details>
+        <details><summary>As peças do site estão sempre disponíveis?</summary><p>Nosso estoque é renovado com frequência. Por isso confirmamos a disponibilidade de cada item direto com você pelo WhatsApp antes de fechar o pedido.</p></details>
+        <details><summary>Posso ver mais novidades?</summary><p>Claro! Acompanhe @use.carvalhobeauty no Instagram para ver lançamentos e novidades.</p></details>
+      </div>
+    </section>
+
+    <!-- ================= CONTATO ================= -->
+    <section class="local-section" id="contato">
+      <div class="local-copy">
+        <p class="eyebrow reveal">PERTO DE VOCÊ</p>
+        <h2 class="reveal" style="--d:.08s">Seu próximo brilho<br>está <em>por aqui.</em></h2>
+        <p class="reveal" style="--d:.16s">Atendimento e entregas locais em Nossa Senhora da Glória, Sergipe. Chame uma de nossas consultoras e tire suas dúvidas.</p>
+        <div class="local-tag reveal" style="--d:.24s">⌖ NOSSA SENHORA DA GLÓRIA · SE</div>
+      </div>
+      <div class="contact-cards">
+        <a class="contact-card reveal" style="--d:.1s" href="https://wa.me/5579996736290?text=Ol%C3%A1%20Ingrid!%20Vim%20pelo%20site%20da%20Carvalho%20Beauty." target="_blank" rel="noopener"><span>ATENDIMENTO</span><strong>Ingrid</strong><small>WhatsApp ↗</small></a>
+        <a class="contact-card reveal" style="--d:.2s" href="https://wa.me/5579998975618?text=Ol%C3%A1%20Yasmim!%20Vim%20pelo%20site%20da%20Carvalho%20Beauty." target="_blank" rel="noopener"><span>ATENDIMENTO</span><strong>Yasmim</strong><small>WhatsApp ↗</small></a>
+        <a class="instagram-card reveal" style="--d:.3s" href="https://www.instagram.com/use.carvalhobeauty/" target="_blank" rel="noopener"><span>ACOMPANHE NOSSAS NOVIDADES</span><strong>Instagram ↗</strong><small>@use.carvalhobeauty</small></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <img src="assets/logo-small.jpg" alt="" class="footer-logo" width="64" height="64">
+    <a class="footer-brand" href="#inicio">CARVALHO <span>BEAUTY</span></a>
+    <p class="footer-script">Beleza, estilo e cuidado em um só lugar!</p>
+    <div class="footer-links"><a href="#colecoes">Coleções</a><a href="#catalogo">Peças</a><a href="#como-comprar">Como comprar</a><a href="#contato">Contato</a></div>
+    <small>© <span id="year"></span> Carvalho Beauty. Todos os direitos reservados.</small>
+  </footer>
+
+  <!-- ================= WHATSAPP FLUTUANTE ================= -->
+  <div class="fab" id="fab">
+    <div class="fab-menu" id="fabMenu">
+      <a href="https://wa.me/5579996736290?text=Ol%C3%A1%20Ingrid!%20Vim%20pelo%20site%20da%20Carvalho%20Beauty." target="_blank" rel="noopener">Ingrid <small>WhatsApp</small></a>
+      <a href="https://wa.me/5579998975618?text=Ol%C3%A1%20Yasmim!%20Vim%20pelo%20site%20da%20Carvalho%20Beauty." target="_blank" rel="noopener">Yasmim <small>WhatsApp</small></a>
+    </div>
+    <button class="fab-btn" id="fabBtn" type="button" aria-label="Falar no WhatsApp" aria-expanded="false">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11.5a8 8 0 0 1-11.9 7L4 20l1.5-4A8 8 0 1 1 20 11.5z"/><path d="M9 8.5c.3 2.5 2.5 5 5.5 6l1.2-1.3-2-1-.8.7c-.8-.4-1.5-1.1-1.9-1.9l.7-.8-1-2z"/></svg>
+    </button>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- ================= SACOLA ================= -->
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Sua sacola" aria-hidden="true">
+    <div class="drawer-head"><div><p class="eyebrow">SELEÇÃO ESPECIAL</p><h2>Sua <em>sacola.</em></h2></div><button id="closeCart" type="button" aria-label="Fechar sacola">×</button></div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="drawer-bottom">
+      <div class="cart-total" id="cartTotal"></div>
+      <p>Valores e disponibilidade serão confirmados no WhatsApp.</p>
+      <label for="contactChoice">Enviar pedido para</label>
+      <select id="contactChoice"><option value="5579996736290">Ingrid</option><option value="5579998975618">Yasmim</option></select>
+      <button class="button button-gold full" id="sendOrder" type="button">FINALIZAR PELO WHATSAPP ↗</button>
+    </div>
+  </aside>
+
+  <script src="products.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
